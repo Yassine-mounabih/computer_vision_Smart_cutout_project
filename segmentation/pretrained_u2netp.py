@@ -3,7 +3,7 @@
 Poids officiels publiés par rembg; téléchargés au premier usage.
 Ce modèle n'est PAS le U-Net à 4 canaux entraîné dans ce projet.
 Il utilise seulement l'image RGB et ne sait pas choisir une instance sur commande.
-Le masque GrabCut guide donc la sélection de l'objet dans l'application.
+Le msq GrabCut guide donc la sélection de l'objet dans l'application.
 """
 from __future__ import annotations
 from pathlib import Path
