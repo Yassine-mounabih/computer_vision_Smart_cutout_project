@@ -1,5 +1,4 @@
 """U²-Net-p réellement pré-entraîné (salient-object segmentation), format ONNX.
-
 Poids officiels publiés par rembg; téléchargés au premier usage.
 Ce modèle n'est PAS le U-Net à 4 canaux entraîné dans ce projet.
 Il utilise seulement l'image RGB et ne sait pas choisir une instance sur commande.
